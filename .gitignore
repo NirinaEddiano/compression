@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+
+# Artefacts generes par les tests et le rapport
+rapport_analyse.html
+samples/sortie.*
+samples/retour.*
+samples/frames/*.ppm
+*.packed.*
+
+# Fichiers pseudo-compresses generes par l'interface
+*.df
+*.lz4
+*.bz2
+*.br01
+*.lx01
+*.jds
+*.adpcm
+*.mdct
+*.vd
+
+# Systeme
+.DS_Store
+Thumbs.db
